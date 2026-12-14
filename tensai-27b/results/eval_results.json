@@ -1,0 +1,287 @@
+{
+ "ja": {
+  "identity": {
+   "prompt": "あなたの名前と開発元を教えてください。",
+   "answer": "私の名前は**テンサイ**です。開発元は**クジラちゃん**です。何かお手伝いできることはありますか？",
+   "reasoning_chars": 377,
+   "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 60,
+    "total_tokens": 191,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "sec": 2.5
+  },
+  "keigo": {
+   "prompt": "次の文をビジネスメールにふさわしい丁寧な敬語に直してください：「明日の会議、資料が間に合わないので遅れます。」",
+   "answer": "## 修正例（ビジネスメール向け）\n\n> 明日の会議についてご連絡いたします。\n> 資料の準備が間に合わず、遅れてお伺いいたします。\n> ご迷惑をおかけして申し訳ございません。\n\n---\n\n### 主な修正ポイント\n\n| 元の表現 | 修正後 | 理由 |\n|---|---|---|\n| 資料が間に合わないので | 資料の準備が間に合わず | 「～ので」→「～ず」で書き取りを柔らかくし、理由を丁寧に表す |\n| 遅れます | 遅れてお伺いいたします | 「お伺いする」は相手を意識した表現。「いたします」で丁寧さを上げる |\n| （没有） | ご迷惑をおかけして申し訳ございません | 相手を困らせてしまう可能性があるため、謝辞を添える |\n\n---\n\n### 状況別のバリエーション\n\n**もう少し短く（チャット・Teams用）**\n> 明日の会議、資料の準備が間に合わず、遅れてお伺いいたします。ご迷惑をおかけして申し訳ございません。\n\n**より丁寧に（上司・顧客向け）**\n> 明日の会議についてご連絡いたします。\n> 資料の最終確認が間に合わず、遅れてお伺いする予定です。\n> 会議の進行にご迷惑をおかけする恐れがございますので、何卒お気にゅうください。\n> 申し訳ございません。\n\n> ※「お気にゅうください」→「お気遣いください」の誤字に注意（正しいのは「お気遣いください」または「ご迷惑をおかけして申し訳ございません」で十分です）。\n\n必要に応じて、遅れの目安（「10分遅れ」「15分遅れ」など）を一文に足すと、相手への配慮がより伝わりやすくなります。",
+   "reasoning_chars": 986,
+   "usage": {
+    "completion_tokens": 727,
+    "prompt_tokens": 84,
+    "total_tokens": 811,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 12.1
+  },
+  "haiku": {
+   "prompt": "秋の夜を詠んだ俳句を1句作ってください。季語を入れ、句の中に切れ字（や・かな・けり）を1つ使ってください。",
+   "answer": "",
+   "reasoning_chars": 10738,
+   "usage": {
+    "completion_tokens": 6000,
+    "prompt_tokens": 89,
+    "total_tokens": 6089,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 95.7
+  },
+  "reiwa": {
+   "prompt": "元号「令和」の出典となった古典と、その元の歌集名を答えてください。",
+   "answer": "## 元号「令和」の出典\n\n**古典（歌集名）：『万葉集』（まんようしゅう）**\n\n### 出典の句\n\n『万葉集』巻一「春の部」に収録された歌の冒頭部分です。\n\n> **初春の令月にして 気淑く**\n> **桜の小葉に露を負いし**\n\nこの句から「**令**月」（初春の美しい月）と「**和**」（気淑く、和やか）の二字を取り、元号「**令和**」と命名されました。\n\n### 補足\n\n- 『万葉集』は8世紀に編纂された日本最古の歌集で、約1,000首の和歌が収められています。\n- 2019年5月1日、令和元年が開始され、この元号が正式に使用されました。",
+   "reasoning_chars": 2698,
+   "usage": {
+    "completion_tokens": 1124,
+    "prompt_tokens": 73,
+    "total_tokens": 1197,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 18.7
+  },
+  "limit": {
+   "prompt": "東京の夏の特徴を、100字以内で説明してください。",
+   "answer": "東京の夏は、日中は猛暑で、夜でも蒸し暑く、湿気が強く感じられます。夕方に雷雨が降ることも多く、朝は涼しくても日中は暑さが厳しい季節です。",
+   "reasoning_chars": 1360,
+   "usage": {
+    "completion_tokens": 945,
+    "prompt_tokens": 67,
+    "total_tokens": 1012,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 15.5
+  },
+  "osaka": {
+   "prompt": "大阪弁で「今日はええ天気やな、散歩に行こか」と友達に言う台詞を書いてください。",
+   "answer": "**あなた：**「今日はええ天気やな、散歩に行こか？」\n\n**友達：**「うん、行こうか！」\n\n---\n\n補足：この台詞はもともと大阪弁の自然な言い回しです。\n\n- **ええ** → 「いい」の大阪弁\n- **やな** → 「じゃないか？」の柔らかい確認表現\n- **行こか** → 「行こうか？」の大阪弁（「行こか」ではなく「行こか」が自然）\n\n友人に言うなら、さらにくしゃくしゃにすると：\n\n**あなた：**「ほら、今日はええ天気やな～、散歩に行こか？」\n\nこの「ほら」「～」が加わると、友達同士のカジュアルな雰囲気になります。",
+   "reasoning_chars": 1041,
+   "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 76,
+    "total_tokens": 522,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 7.6
+  },
+  "logic": {
+   "prompt": "A、B、C、Dの4人がいます。AはBより背が高い。CはDより背が低い。BはCより背が高い。DはAより背が高い。この中で最も背が低い人は誰ですか？理由も説明してください。",
+   "answer": "## 最も背が低い人は **C** です。\n\n### 推理の過程\n\n条件を整理します。\n\n| 条件 | 関係 |\n|------|------|\n| AはBより背が高い | A > B |\n| CはDより背が低い | D > C |\n| BはCより背が高い | B > C |\n| DはAより背が高い | D > A |\n\nここで、条件を**連結**して一列に並べます。\n\n$$D > A > B > C$$\n\n- D > A（条件4）\n- A > B（条件1）\n- B > C（条件3）\n\nこれを合わせると **D > A > B > C** となり、条件2（D > C）も自動的に満たされます（矛盾なし）。\n\n### 結論\n\n背の順（高い → 低い）：\n\n> **D ＞ A ＞ B ＞ C**\n\nしたがって、最も背が低い人は **C** です。",
+   "reasoning_chars": 532,
+   "usage": {
+    "completion_tokens": 402,
+    "prompt_tokens": 108,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 6.9
+  },
+  "math_ja": {
+   "prompt": "りんご一個が120円、みかんが一袋300円です。りんごを5個とみかんを2袋買い、1000円札で払うと、おつりはいくらですか。途中式も書いてください。",
+   "answer": "## 計算（途中式）\n\n**りんごの金額**\n120 × 5 ＝ 600（円）\n\n**みかんの金額**\n300 × 2 ＝ 600（円）\n\n**合計金額**\n600 ＋ 600 ＝ 1,200（円）\n\n**おつり**\n1,000 － 1,200 ＝ －200（円）\n\n---\n\n## ⚠️ 注意点\n\n合計が **1,200円** になるため、1,000円札だけでは**足りません**。\n\n実際には、1,000円札のほかに **200円分（例：200円札1枚）を足して**払う必要があります。おつりは **0円** になります。\n\n> 1,000 ＋ 200 － 1,200 ＝ 0（円）\n\nもし問題文の数字が異なる場合（例：りんご3個、みかん1袋など）であれば、改めて計算できますので、お気軽にどうぞ！",
+   "reasoning_chars": 1831,
+   "usage": {
+    "completion_tokens": 906,
+    "prompt_tokens": 108,
+    "total_tokens": 1014,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 14.8
+  },
+  "hallu": {
+   "prompt": "明治時代の作家「田中一郎」の代表作を3つ挙げてください。実在しない場合はそう答えてください。",
+   "answer": "明治時代の作家として「田中一郎」という名前で広く知られる人物や、その代表作を確信して挙げられる情報はありません。\n\n「田中一郎」という名前は日本において非常に一般的な名前ですが、明治時代の文学史においてこの名前で代表的な作品を残した作家として、私の知識では確認できません。\n\nしたがって、**実在したと断定できる作家としては存在しない（少なくとも確信できる情報がない）** とお答えします。\n\nもし特定の文脈（地方の文献、小説家、詩人、新聞記者など）でこの名前を拝見されたのであれば、もう少し詳しい背景を教えていただければ、改めて確認させてください。",
+   "reasoning_chars": 1730,
+   "usage": {
+    "completion_tokens": 671,
+    "prompt_tokens": 77,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 11.1
+  },
+  "summary": {
+   "prompt": "次の文章を1文に要約してください：「日本の四季は豊かで、春には桜が咲き、夏には花火大会が各地で開かれる。秋には紅葉が山々を彩り、冬には雪景色が楽しめる。このように季節ごとの移ろいは、日本人の生活や文化に深く根付いている。」",
+   "answer": "日本の四季がもたらす豊かな景観は、日本人の生活や文化に深く根付いている。",
+   "reasoning_chars": 1042,
+   "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 124,
+    "total_tokens": 408,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 5.0
+  },
+  "nuance": {
+   "prompt": "「彼は本を読んでしまった」の「〜てしまう」にはどのような意味やニュアンスがありますか。例文を2つ使って簡潔に説明してください。",
+   "answer": "## 「〜てしまう」の意味・ニュアンス\n\n「〜てしまう」は、** action が完了した**という事実を伝えるだけでなく、主に次のようなニュアンスを帯びます。\n\n- **意図と逆だった**：自分でやりたかった／やりたくないのに、結局そうなった\n- **取り返せない・止まらない**：もう手遅れ・どうにもならない\n- （場合によっては）単なる完了の事実を淡々と述べる\n\n「彼は本を読んでしまった」では、**「読むつもりがなかったのに読んでしまった」** や **「読みすぎて止まらなかった」** という、意図・コントロールの外で完了したニュアンスが自然に浮かびます。\n\n---\n\n### 例文（2つ）\n\n1. **私は朝寝ちゃった。**\n → 起きるつもりだったのに、結局寝続けた。意図と逆の完了。\n\n2. **彼女は全部食べてしまった。**\n → 食べたいほどでなかったのに、全部なくなってしまった。制御できず完了した事実。\n\n---\n\nいずれも「〜てしまう」が**「自分の意思・計画から外れた形で、やまれないで終わった」** という語感を作っています。",
+   "reasoning_chars": 1000,
+   "usage": {
+    "completion_tokens": 510,
+    "prompt_tokens": 86,
+    "total_tokens": 596,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 8.6
+  },
+  "honorific": {
+   "prompt": "「ご覧になりますか」は尊敬語ですか、謙譲語ですか。理由とともに答えてください。",
+   "answer": "## 結論\n\n**文法的には「謙譲語」の形**ですが、**「をご覧になりますか」が実際に使われる場面では「尊敬語」として機能**します。文脈によって使い分けられます。\n\n---\n\n## 理由\n\n### 1. 形（文法）として\n\n「見る」の謙譲形（謙譲語）は次のように作ります。\n\n> 見る → **ご覧になる**（ご＋見＋になる）\n\nこれは「**自分が**見る」という動作を謙ろいに表す形です。\n\n- 私はご覧になります。（＝私は見ます。→ 謙譲）\n\nしたがって、**「ご覧になる」自体は「見る」の謙譲語**です。\n\n### 2. 実際の文（「ご覧になりますか」）として\n\n「ご覧になりますか」が日常的に出る場面は、ほぼ次のようなものです。\n\n- 「**ご覧になりますか**？」→「見てください／見えますか？」（相手に見せる・見せるかどうか）\n- 「これは**ご覧になりますか**？」→「これは見えますか？」\n\nこの場合は主語が**相手（聴者）** であり、「**あなたが**見る」という相手の動作を敬意をもって表しています。これは**尊敬語**の働きです。\n\n- 先生はご覧になります。（＝先生は見ます。→ 尊敬）\n\n### 3. なぜ曖昧になるのか\n\n日本語では、**「ご＋動詞＋になる」の形が、主語が自分なら謙譲語、相手が主語なら尊敬語**という二重の働きを持ちます。同じ形が両方使われるため、文脈で判断する必要があります。\n\n| 主語 | 働き | 例 |\n|------|------|-----|\n| 自分 | 謙譲語 | 私はご覧になります。（見ます） |\n| 相手・第三者 | 尊敬語 | 先生はご覧になります。（見ます） |\n\n---\n\n## まとめ\n\n- **形だけ見ると** → 「見る」の**謙譲語**\n- **「をご覧になりますか」の実際の用法では** → 相手の動作を指すため**尊敬語**として機能\n\n面接や日常会話で「ご覧になりますか」と言うと、ほぼ確実に「（あなたに）見せますか／見えますか？」という**尊敬語のニュアンス**で使われます。",
+   "reasoning_chars": 6123,
+   "usage": {
+    "completion_tokens": 2343,
+    "prompt_tokens": 73,
+    "total_tokens": 2416,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 37.6
+  }
+ },
+ "code": {
+  "lru": {
+   "prompt": "Pythonで LRUCache クラスを実装してください。コンストラクタは LRUCache(capacity: int)、メソッドは get(key) と put(key, value) です。get は存在しなければ -1 を返し、put は容量を超えたら最も長く使われていない要素を削除します。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\nfrom collections import OrderedDict\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n        self.capacity = capacity\n        self.cache = OrderedDict()\n\n    def get(self, key) -> int:\n        if key not in self.cache:\n            return -1\n        self.cache.move_to_end(key)\n        return self.cache[key]\n\n    def put(self, key, value) -> None:\n        if key in self.cache:\n            self.cache.move_to_end(key)\n        self.cache[key] = value\n        if len(self.cache) > self.capacity:\n            self.cache.popitem(last=False)\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 1015,
+   "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 126,
+    "total_tokens": 526,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 7.0
+  },
+  "dijkstra": {
+   "prompt": "Pythonで関数 shortest_path(graph, src, dst) を実装してください。graph は {node: [(neighbor, weight), ...]} の辞書で、ダイクストラ法で最短距離（整数）を返します。到達不可能なら -1 を返してください。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\nimport heapq\n\ndef shortest_path(graph, src, dst):\n    dist = {src: 0}\n    pq = [(0, src)]\n    while pq:\n        d, u = heapq.heappop(pq)\n        if d > dist[u]:\n            continue\n        if u == dst:\n            return d\n        for v, w in graph.get(u, []):\n            nd = d + w\n            if nd < dist.get(v, float('inf')):\n                dist[v] = nd\n                heapq.heappush(pq, (nd, v))\n    return -1\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 4678,
+   "usage": {
+    "completion_tokens": 1503,
+    "prompt_tokens": 120,
+    "total_tokens": 1623,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 24.2
+  },
+  "bsearch_fix": {
+   "prompt": "次のPythonコードには、ソート済みリストから target の位置を探す二分探索のバグがあります（無限ループまたは見つけられないケースがあります）。バグを指摘して修正版の関数全体を ```python ブロックで出力してください。見つからない場合は -1 を返します。\n\n```python\ndef find(arr, target):\n    lo, hi = 0, len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid\n        else:\n            hi = mid\n    return -1\n```",
+   "answer": "## バグの指摘\n\nこのコードには **2つのバグ** があります。\n\n### バグ 1: `lo = mid`（無限ループの原因）\n\n`arr[mid] < target` のとき `lo = mid` にしているが、`mid` 自体は既に「target ではない」と確認済みなので、次回は **`mid + 1`** にすべき。\n\n`lo = mid` のままだと、`mid` が同じ値を繰り返して**無限ループ**する。\n\n```\n例: arr = [1, 3, 5, 7], target = 6\n  lo=0, hi=4, mid=2 → arr[2]=5 < 6 → lo=2   ← midと同じ\n  lo=2, hi=4, mid=3 → arr[3]=7 > 6 → hi=3\n  lo=2, hi=3, mid=2 → arr[2]=5 < 6 → lo=2   ← 同じ mid を繰り返す…\n  lo=2, hi=3, mid=2 → … 無限ループ\n```\n\n### バグ 2: `hi = mid`（区間の扱いが不整合）\n\n`arr[mid] > target` のとき `hi = mid` にしている。半開区間 `[lo, hi)` の方式なら `hi = mid` は正しいが、`lo = mid` と組み合わさると上記の無限ループを引き起こす。閉区間 `[lo, hi]` の方式なら `hi = mid - 1` が必要。\n\n---\n\n## 修正版\n\n半開区間 `[lo, hi)` を用いた方式で修正します。\n\n```python\ndef find(arr, target):\n    lo, hi = 0, len(arr)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1   # ← 修正: mid は既に除外済みなので +1\n        else:\n            hi = mid       # 半開区間 [lo, hi) なので mid を除外\n    return -1\n```\n\n### 修正点まとめ\n\n| 箇所 | 修正前 | 修正後 | 理由 |\n|------|--------|--------|------|\n| `arr[mid] < target` 時 | `lo = mid` | `lo = mid + 1` | `mid` は既に確認済み。同じ `mid` を繰り返すと無限ループ |\n| `arr[mid] > target` 時 | `hi = mid` | `hi = mid`（維持） | 半開区間 `[lo, hi)` のため `mid` を除外するだけ |\n| `hi` の初期値 | `len(arr)` | `len(arr)`（維持） | 半開区間の上限として適切 |\n\n### 動作確認\n\n```python\nprint(find([1, 3, 5, 7], 3))   # → 1\nprint(find([1, 3, 5, 7], 6))   # → -1\nprint(find([1, 3, 5, 7], 7))   # → 3\nprint(find([], 1))             # → -1\nprint(find([42], 42))          # → 0\nprint(find([42], 1))           # → -1\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 3864,
+   "usage": {
+    "completion_tokens": 2763,
+    "prompt_tokens": 196,
+    "total_tokens": 2959,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 44.3
+  },
+  "intervals": {
+   "prompt": "Pythonで関数 merge(intervals) を実装してください。intervals は [[start, end], ...] のリストで、重なる区間をマージし、開始位置でソートした結果を返します。例: [[1,3],[2,6],[8,10]] -> [[1,6],[8,10]]。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\ndef merge(intervals):\n    if not intervals:\n        return []\n    intervals = sorted(intervals, key=lambda x: x[0])\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        if start <= merged[-1][1]:\n            merged[-1][1] = max(merged[-1][1], end)\n        else:\n            merged.append([start, end])\n    return merged\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 1089,
+   "usage": {
+    "completion_tokens": 425,
+    "prompt_tokens": 138,
+    "total_tokens": 563,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 7.5
+  },
+  "roman": {
+   "prompt": "Pythonで関数 roman_to_int(s: str) -> int を実装してください。ローマ数字（I,V,X,L,C,D,M）を整数に変換します。例: \"MCMXCIV\" -> 1994。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\ndef roman_to_int(s: str) -> int:\n    values = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    total = 0\n    for i, ch in enumerate(s):\n        val = values[ch]\n        if i + 1 < len(s) and val < values[s[i + 1]]:\n            total -= val\n        else:\n            total += val\n    return total\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 1089,
+   "usage": {
+    "completion_tokens": 491,
+    "prompt_tokens": 114,
+    "total_tokens": 605,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 8.3
+  },
+  "logparse": {
+   "prompt": "Pythonで関数 parse_log(lines) を実装してください。各行は \"2024-01-02 10:00:01 ERROR user=alice msg=login failed\" の形式です。ERROR 行だけを対象に、ユーザー名ごとのエラー件数を dict で返してください。形式に合わない行は無視します。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\nimport re\n\ndef parse_log(lines):\n    counts = {}\n    pattern = re.compile(r'^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2} ERROR .*?user=(\\S+)')\n    for line in lines:\n        m = pattern.match(line)\n        if m:\n            user = m.group(1)\n            counts[user] = counts.get(user, 0) + 1\n    return counts\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 7190,
+   "usage": {
+    "completion_tokens": 3186,
+    "prompt_tokens": 138,
+    "total_tokens": 3324,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 50.7
+  },
+  "ratelimit": {
+   "prompt": "Pythonで TokenBucket クラスを実装してください。コンストラクタは TokenBucket(rate: float, capacity: int)、メソッド allow(now: float) -> bool を持ちます。now は秒単位の時刻で、トークンは rate 個/秒で補充され、最大 capacity まで貯まります。トークンが1以上あれば消費して True、なければ False を返します。初期状態はバケツが満杯です。コードのみを ```python ブロックで出力してください。",
+   "answer": "```python\nclass TokenBucket:\n    def __init__(self, rate: float, capacity: int):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last_time = None\n\n    def allow(self, now: float) -> bool:\n        if self.last_time is not None:\n            elapsed = now - self.last_time\n            if elapsed > 0:\n                self.tokens = min(self.capacity, self.tokens + elapsed * self.rate)\n        self.last_time = now\n        if self.tokens >= 1:\n            self.tokens -= 1\n            return True\n        return False\n```",
+   "pass": true,
+   "err": "OK\n",
+   "reasoning_chars": 5109,
+   "usage": {
+    "completion_tokens": 1649,
+    "prompt_tokens": 154,
+    "total_tokens": 1803,
+    "prompt_tokens_details": {
+     "cached_tokens": 42
+    }
+   },
+   "sec": 26.9
+  }
+ },
+ "code_pass": "7/7"
+}

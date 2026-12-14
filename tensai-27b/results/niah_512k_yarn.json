@@ -1,0 +1,32 @@
+[
+ {
+  "target": 500000,
+  "depth": 0.1,
+  "prompt_tokens": 510065,
+  "pass": true,
+  "answer": "青い月の鍵",
+  "wall_s": 1036.3,
+  "prefill_tps": 492.7,
+  "decode_tps": 23.1
+ },
+ {
+  "target": 500000,
+  "depth": 0.5,
+  "prompt_tokens": 510065,
+  "pass": true,
+  "answer": "青い月の鍵",
+  "wall_s": 1033.7,
+  "prefill_tps": 493.9,
+  "decode_tps": 23.6
+ },
+ {
+  "target": 500000,
+  "depth": 0.9,
+  "prompt_tokens": 510065,
+  "pass": true,
+  "answer": "青い月の鍵",
+  "wall_s": 1034.4,
+  "prefill_tps": 493.6,
+  "decode_tps": 23.1
+ }
+]

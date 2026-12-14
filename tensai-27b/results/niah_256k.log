@@ -1,0 +1,5 @@
+chars/token ratio = 1.396
+{"target": 250000, "depth": 0.1, "prompt_tokens": 253993, "pass": true, "answer": "青い月の鍵", "wall_s": 339.8, "prefill_tps": 748.6, "decode_tps": 30.9}
+{"target": 250000, "depth": 0.5, "prompt_tokens": 253993, "pass": true, "answer": "青い月の鍵", "wall_s": 341.0, "prefill_tps": 745.9, "decode_tps": 31.7}
+{"target": 250000, "depth": 0.9, "prompt_tokens": 253993, "pass": true, "answer": "青い月の鍵", "wall_s": 341.1, "prefill_tps": 745.7, "decode_tps": 31.5}
+DONE

@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | [memt-1.0](memt-1.0/) | [MemT-1.0](https://huggingface.co/MemTensor/MemT-1.0-Flash)（ネイティブ記憶 LLM） | 記憶状態は本当に定数サイズ（64.0倍を実測）。だが **full context に全カテゴリで負ける**（F1 32.75 vs 55.47）。そして **記憶未投入なら backbone と 693/693 テンソルがビット同一** |
 | [spikingbrain-7b](spikingbrain-7b/) | [SpikingBrain-7B](https://github.com/BICLab/SpikingBrain-7B)（脳型スパイキング LLM） | prefill は本当に 4k–128k で平坦（13,100 tok/s、65k で 5.6倍）。だが **4096 トークンより前は取り出せない**（needle 0%、親の Qwen2.5-7B は全セル 100%）。「69% 疎性」は**素の Qwen2.5-7B でも 0.3 ポイント以内で同じ数字が出る**。MMLU-Pro は親に **−17.35** |
+| [tensai-27b](tensai-27b/) | [Ternary-Tensai-2.5-27B](https://huggingface.co/Kujira/Ternary-Tensai-2.5-27B-GGUF)（Q2_0 GGUF、Qwen3.5 系 27B） | コーディング **7/7**（自動テスト）。日本語は流暢だが **引用を捏造し、「ご覧になる」を謙譲語と誤判定**。生成 62–64 tok/s。針テストは **256K・512K（YaRN）とも 3/3**。MTP 高速化は未測定 |
 | [yasakani](yasakani/) | [`.yskn`](https://github.com/yasakani-dev/yasakani) 形式（QTIP 系 trellis 量子化） | 仕様書だけから独立実装して復号成功（相対誤差 0.0910、仕様の 0.085–0.106 内）。**公開重みは本物**。A100 に移植し、上流の PDL バグを直して +4.1% |
 
 ## 自作の量子化・推論

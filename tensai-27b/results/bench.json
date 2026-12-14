@@ -1,0 +1,26 @@
+{
+ "think=False,short": {
+  "decode_tps_median": 44.0,
+  "prefill_tps_median": 22.2,
+  "prompt_tok": 23,
+  "gen_tok": 2
+ },
+ "think=False,long_ctx": {
+  "decode_tps_median": 62.4,
+  "prefill_tps_median": 21.1,
+  "prompt_tok": 5724,
+  "gen_tok": 185
+ },
+ "think=True,short": {
+  "decode_tps_median": 63.7,
+  "prefill_tps_median": 25.7,
+  "prompt_tok": 63,
+  "gen_tok": 55
+ },
+ "think=True,long_ctx": {
+  "decode_tps_median": 62.8,
+  "prefill_tps_median": 25.6,
+  "prompt_tok": 5764,
+  "gen_tok": 437
+ }
+}

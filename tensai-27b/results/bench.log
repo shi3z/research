@@ -1,0 +1,38 @@
+think=False short run0: gen=2 prompt=23 decode=44.2 tok/s prefill=118.8 tok/s wall=0.5s
+think=False short run1: gen=2 prompt=23 decode=44.0 tok/s prefill=21.7 tok/s wall=0.2s
+think=False short run2: gen=2 prompt=23 decode=43.8 tok/s prefill=22.2 tok/s wall=0.2s
+think=False long_ctx run0: gen=185 prompt=5724 decode=62.4 tok/s prefill=1357.5 tok/s wall=7.5s
+think=False long_ctx run1: gen=145 prompt=5724 decode=62.0 tok/s prefill=17.0 tok/s wall=2.6s
+think=False long_ctx run2: gen=211 prompt=5724 decode=62.4 tok/s prefill=21.1 tok/s wall=3.6s
+think=True short run0: gen=55 prompt=63 decode=63.7 tok/s prefill=220.4 tok/s wall=1.7s
+think=True short run1: gen=44 prompt=63 decode=63.4 tok/s prefill=25.7 tok/s wall=0.8s
+think=True short run2: gen=54 prompt=63 decode=63.8 tok/s prefill=25.7 tok/s wall=1.0s
+think=True long_ctx run0: gen=437 prompt=5764 decode=62.7 tok/s prefill=1328.2 tok/s wall=11.6s
+think=True long_ctx run1: gen=477 prompt=5764 decode=63.0 tok/s prefill=19.9 tok/s wall=7.8s
+think=True long_ctx run2: gen=454 prompt=5764 decode=62.8 tok/s prefill=25.6 tok/s wall=7.4s
+{
+ "think=False,short": {
+  "decode_tps_median": 44.0,
+  "prefill_tps_median": 22.2,
+  "prompt_tok": 23,
+  "gen_tok": 2
+ },
+ "think=False,long_ctx": {
+  "decode_tps_median": 62.4,
+  "prefill_tps_median": 21.1,
+  "prompt_tok": 5724,
+  "gen_tok": 185
+ },
+ "think=True,short": {
+  "decode_tps_median": 63.7,
+  "prefill_tps_median": 25.7,
+  "prompt_tok": 63,
+  "gen_tok": 55
+ },
+ "think=True,long_ctx": {
+  "decode_tps_median": 62.8,
+  "prefill_tps_median": 25.6,
+  "prompt_tok": 5764,
+  "gen_tok": 437
+ }
+}
